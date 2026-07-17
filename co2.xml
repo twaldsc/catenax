@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProductCarbonFootprint xmlns="https://example.org/catenax/pcf">
+    <Product>
+        <PartNumber>4711-ABC</PartNumber>
+        <ProductName>Electric Motor</ProductName>
+        <Manufacturer>Example Supplier GmbH</Manufacturer>
+    </Product>
+
+    <CarbonFootprint>
+        <DeclaredUnit>1 Piece</DeclaredUnit>
+        <PCF>12.54</PCF>
+        <Unit>kg CO2e</Unit>
+        <CalculationMethod>ISO 14067</CalculationMethod>
+        <ReportingPeriod>
+            <Start>2025-01-01</Start>
+            <End>2025-12-31</End>
+        </ReportingPeriod>
+    </CarbonFootprint>
+</ProductCarbonFootprint>
